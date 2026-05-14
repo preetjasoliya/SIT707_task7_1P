@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<form action="http://127.0.0.1:8082/login" method="post">
+    <label for="username">User name:</label><br>
+    <input type="text" id="username" name="username"><br><br>
+
+    <label for="passwd">Password:</label><br>
+    <input type="password" id="passwd" name="passwd"><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <input type="submit" value="Login">
+</form>
+
+<p>The login request will be sent to the Java back-end login servlet.</p>
+
+</body>
+</html>
